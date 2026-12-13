@@ -12,7 +12,7 @@ namespace ConsoleLogApp
         {
             int a = 10;
             int b = 60;
-            int c = a + b
+            int c = a + b;
         }
     }
 }
